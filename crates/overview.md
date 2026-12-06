@@ -13,6 +13,7 @@ Oakheart features multiple crate types that reward you with valuable items, reso
 | **Rose Crate** | Store purchase | Spawn - Crates Pavilion |
 | **Lily Crate** | Store purchase | Spawn - Crates Pavilion |
 | **Wendigo Crate** | Store purchase (Halloween 2026, sold until November 15) | Spawn - Crates Pavilion |
+| **Holly King Crate** | Store purchase (Christmas 2026, sold until January 12) | Spawn - Crates Pavilion |
 | **Emerald Crate** | Coming soon (post-launch update) | Spawn - Crates Pavilion |
 | **Seasonal Crate** | Coming soon (seasonal events) | Spawn - Crates Pavilion |
 
@@ -83,5 +84,6 @@ Seasonal crates contain **exclusive items** only available during that event.
 - [Vote Crate](vote-crate.md) — Full loot table
 - [Paid Crates](paid-crates.md) — Store crate details
 - [Wendigo Crate](wendigo-crate.md) — Halloween 2026 crate
+- [Holly King Crate](holly-king-crate.md): Christmas 2026 crate
 - [Emerald Crate](emerald-crate.md) — Emerald sink crate
 - [Traders Overview](../traders/overview.md) — Token and Crystal Traders
