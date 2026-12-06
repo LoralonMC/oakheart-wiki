@@ -3,7 +3,7 @@
 The Holly King Crate is Oakheart's Christmas 2026 crate. In old English folklore the Holly King rules the dark half of the year, and his crate's centrepiece is the **Holly King set**: holly and berry wraps for every tool and weapon, the Holly King Elytra, the Holly King Crown, a chat tag and a join/leave message. The set was made for this year only and will never come back in any later crate.
 
 {% hint style="warning" %}
-**Keys are sold until January 12.** After that the crate retires, but it never stops working: any Holly King Crate Key you hold opens it forever, and the crate keeps exactly the rewards it has today.
+**Keys are sold from December 12 to January 12.** After that the crate retires, but it never stops working: any Holly King Crate Key you hold opens it forever, and the crate keeps exactly the rewards it has today.
 {% endhint %}
 
 ---
@@ -24,7 +24,7 @@ Keys are physical items. You can trade them, and they never expire.
 
 ## Where to Open
 
-Open it at `/warp crates`. Left-click the crate to preview everything inside.
+Open it at `/warp crates`. Left-click the crate to preview everything inside, even before keys go on sale.
 
 ---
 
