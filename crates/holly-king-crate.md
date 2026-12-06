@@ -10,7 +10,7 @@ The Holly King Crate is Oakheart's Christmas 2026 crate. In old English folklore
 
 ## How to Get Keys
 
-Holly King Crate Keys are sold on the [server store](https://oakheart.net/store). Three of them are also behind doors 12, 18 and 25 of the `/advent` calendar. They don't drop from votes, other crates or anywhere else in-game.
+Holly King Crate Keys are sold on the [server store](https://oakheart.net/store). Three of the `/advent` calendar's doors hold one too. They don't drop from votes, other crates or anywhere else in-game.
 
 | Pack | Price | Per Key |
 |------|-------|---------|
